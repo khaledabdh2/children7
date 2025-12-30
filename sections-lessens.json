@@ -1,0 +1,1454 @@
+{
+  "uiDefaults": { "rtl": true, "lang": "ar" },
+  "levels": [
+    {
+      "levelId": "preliminary",
+      "levelTitle": "المستوى التمهيدي",
+      "levelDesc": "مستوى البداية للأطفال (مفردات أساسية + تفاعل)",
+      "sections": [
+        {
+          "sectionId": "animals",
+          "sectionTitle": "أسماء الحيوانات",
+          "sectionDesc": "تعلّم أسماء حيوانات شائعة",
+          "sectionIcon": "🐾",
+          "lessons": [
+            {
+              "lessonId": "animals_basics_alltypes",
+              "title": "الحيوانات",
+              "desc": "",
+              "videoUrl": "vidioes/تعليم الأطفال النطق_ حيوانات المزرعة(480P).mp4",
+              "items": [
+                {
+                  "itemId": "cow",
+                  "front": {
+                    "text": "بقرة",
+                    "title": "حيوان المزرعة",
+                    "desc": "يعطينا الحليب",
+                    "imageUrl": "images/cowFront.jpeg",
+                    "audioUrl": "sounds/cow-mooing-343423.mp3"
+                  },
+                  "back": {
+                    "text": "البقرة",
+                    "title": "البقرة",
+                    "desc": "تعيش في المزرعة",
+                    "imageUrl": "images/cow-eat.jpeg",
+                    "audioUrl":"sounds/cow-mooing-343423.mp3"
+                  }
+                },
+                {
+                  "itemId": "sheep",
+                  "front": {
+                    "text": "خروف",
+                    "title": "حيوان صوفي",
+                    "desc": "يعطينا الصوف",
+                    "imageUrl": "images/sheep.webp",
+                    "audioUrl": "sounds/sheep_sound.mp3"
+                  },
+                  "back": {
+                    "text": "🐑",
+                    "title": "الخروف",
+                    "desc": "صوته: مأمأة",
+                    "imageUrl": "images/sheep.webp",
+                    "audioUrl": "sounds/sheep_sound.mp3"
+                  }
+                },
+                {
+                  "itemId": "lion",
+                  "front": {
+                    "text": "أسد",
+                    "title": "حيوان الغابة",
+                    "desc": "يُسمّى ملك الغابة",
+                    "imageUrl": "images/lion.jpeg",
+                    "audioUrl": "sounds/lion_sound.mp3"
+                  },
+                  "back": {
+                    "text": "الأسد",
+                    "title": "الأسد",
+                    "desc": "صوته: زئير",
+                    "imageUrl": "images/lion.jpeg",
+                    "audioUrl":"sounds/lion_sound.mp3"
+                  }
+                }
+              ],
+              "interactive": {
+                "feedbackAudio": {
+                    "correct": "sounds/correct.mp3",
+                  "wrong": "sounds/wrong.mp3"
+                },
+                "availableQuestionTypes": [
+                  "multiple_choice",
+                  "listen_choose",
+                  "match",
+                  "drag_drop",
+                  "ordering",
+                  "classification",
+                  "coloring",
+                  "build_construct",
+                  "trace_write"
+                ],
+                "flowByItem": {
+                  "cow": [
+                    "an_q_match",
+                    "an_q_multiple_choice",
+                    "an_q_coloring",
+                    "an_q_listen_choose",
+                    "an_q_drag_drop",
+                    "an_q_ordering",
+                    "an_q_classification",
+                    "an_q_build_construct",
+                    "an_q_trace_write"
+                  ],
+                  "sheep": [
+                    "an_q_trace_write",
+                    "an_q_multiple_choice",
+                    "an_q_listen_choose",
+                    "an_q_match",
+                    "an_q_drag_drop",
+                    "an_q_ordering",
+                    "an_q_classification",
+                    "an_q_coloring",
+                    "an_q_build_construct"
+                  ],
+                  "lion": [
+                    "an_q_trace_write",
+                    "an_q_multiple_choice",
+                    "an_q_listen_choose",
+                    "an_q_match",
+                    "an_q_drag_drop",
+                    "an_q_ordering",
+                    "an_q_classification",
+                    "an_q_coloring",
+                    "an_q_build_construct"
+                  ]
+                },
+                "questionBank": [
+                  {
+                    "id": "an_q_trace_write",
+                    "type": "trace_write",
+                    "prompt": { "text": "اكتب كلمة: بقرة" },
+                    "trace": { "text": "بقرة", "svgUrl": "writing/cow.svg" },
+                    "canvas": { "width": 900, "height": 300 },
+                    "minInkPixels": 5400
+                  },
+                  {
+                    "id": "an_q_multiple_choice",
+                    "type": "multiple_choice",
+                    "prompt": {
+                      "text": "اختر الحيوان الذي يعطينا الحليب",
+                      "imageUrl": "images/animals/cow.webp",
+                      "audioUrl": "sounds/correct.mp3"
+                    },
+                    "choices": [
+                      {
+                        "id": "cow",
+                        "text": "بقرة",
+                        "imageUrl": "images/cow-eat.jpeg",
+                        "audioUrl": "sounds/cow-mooing-343423.mp3"
+                      },
+                      {
+                        "id": "sheep",
+                        "text": "خروف",
+                        "imageUrl": "images/sheep.webp",
+                        "audioUrl": "sounds/sheep_sound.mp3"
+                      },
+                      {
+                        "id": "lion",
+                        "text": "أسد",
+                        "imageUrl": "images/lion.jpeg",
+                        "audioUrl": "sounds/lion_sound.mp3"
+                      }
+                    ],
+                    "answer": { "choiceId": "cow" }
+                  },
+                  {
+                    "id": "an_q_listen_choose",
+                    "type": "listen_choose",
+                    "prompt": {
+                      "text": "استمع ثم اختر الحيوان",
+                      "imageUrl": "images/cow-eat.jpeg",
+                      "audioUrl": "sounds/cow-mooing-343423.mp3"
+                    },
+                    "choices": [
+                      {
+                        "id": "cow",
+                        "text": "بقرة",
+                        "imageUrl": "images/cow-eat.jpeg",
+                        "audioUrl": "sounds/cow-mooing-343423.mp3"
+                      },
+                      {
+                        "id": "sheep",
+                        "text": "خروف",
+                        "imageUrl": "images/sheep.webp",
+                        "audioUrl": "sounds/sheep_sound.mp3"
+                      },
+                      {
+                        "id": "lion",
+                        "text": "أسد",
+                        "imageUrl":"images/lion.jpeg",
+                        "audioUrl": "sounds/lion_sound.mp3"
+                      }
+                    ],
+                    "answer": { "choiceId": "cow" }
+                  },
+                  { 
+                      
+                    "id": "an_q_match",
+                    "type": "match",
+                    "prompt": {
+                      "text": "طابق الحيوان مع اسمه",
+                      "imageUrl": "images/ui/match.webp",
+                      "audioUrl":"sounds/cow-mooing-343423.mp3"
+                    },
+                    "left": [
+                      { "id": "l_cow", "text": "🐮", "imageUrl": "images/cow-eat.jpeg"},
+                      { "id": "l_sheep", "text": "🐑", "imageUrl": "images/sheep.webp" },
+                      { "id": "l_lion", "text": "🦁", "imageUrl": "images/lion.jpeg"}
+                    ],
+                    "right": [
+                      { "id": "r_cow", "text": "بقرة", "audioUrl": "sounds/cow-mooing-343423.mp3" },
+                      { "id": "r_sheep", "text": "خروف", "audioUrl": "sounds/sheep_sound.mp3" },
+                      { "id": "r_lion", "text": "أسد", "audioUrl": "sounds/lion_sound.mp3" }
+                    ],
+                    "pairs": [
+                      { "leftId": "l_cow", "rightId": "r_cow" },
+                      { "leftId": "l_sheep", "rightId": "r_sheep" },
+                      { "leftId": "l_lion", "rightId": "r_lion" }
+                    ]
+                  },
+                  {
+                    "id": "an_q_drag_drop",
+                    "type": "drag_drop",
+                    "prompt": {
+                      "text": "ضع الكلمة تحت الصورة الصحيحة",
+                      "imageUrl": "images/ui/drag.webp",
+                      "audioUrl": "sounds/correct.mp3"
+                    },
+                    "draggable": [
+                
+
+                      { "id": "d_cow", "text": "بقرة", "audioUrl": "sounds/cow-mooing-343423.mp3" },
+                      { "id": "d_sheep", "text": "خروف", "audioUrl": "sounds/sheep_sound.mp3" },
+                      { "id": "d_lion", "text": "أسد", "audioUrl": "sounds/lion_sound.mp3"  }
+                    ],
+                    "targets": [
+                      { "id": "t_cow", "label": "🐮", "imageUrl": "images/cow-eat.jpeg"},
+                      { "id": "t_sheep", "label": "🐑", "imageUrl":"images/sheep.webp" },
+                      { "id": "t_lion", "label": "🦁", "imageUrl":  "images/lion.jpeg" }
+                    ],
+                    "map": [
+                      { "dragId": "d_cow", "targetId": "t_cow" },
+                      { "dragId": "d_sheep", "targetId": "t_sheep" },
+                      { "dragId": "d_lion", "targetId": "t_lion" }
+                    ]
+                  },
+                  {
+                    "id": "an_q_ordering",
+                    "type": "ordering",
+                    "prompt": {
+                      "text": "رتّب الحيوانات حسب الحجم (الأكبر أولًا)",
+                      "imageUrl": "images/ui/order.webp",
+                      "audioUrl": "sounds/correct.mp3"
+                    },
+                    "tiles":[
+{
+  "id": "o_cow",
+  "text": "بقرة",
+  "imageUrl": "images/cow-eat.jpeg",
+  "audioUrl": "sounds/cow-mooing-343423.mp3"
+},
+{
+  "id": "o_lion",
+  "text": "أسد",
+  "imageUrl": "images/lion.jpeg",
+  "audioUrl": "sounds/lion_sound.mp3"
+},
+{
+  "id": "o_sheep",
+  "text": "خروف",
+  "imageUrl": "images/sheep.webp",
+  "audioUrl": "sounds/sheep_sound.mp3"
+}
+
+]
+,
+                    "answer": { "orderedIds": ["o_cow", "o_lion", "o_sheep"] }
+                  },
+                  {
+                    "id": "an_q_classification",
+                    "type": "classification",
+                    "prompt": {
+                      "text": "صنّف الحيوانات: مزرعة أم غابة أم سافانا",
+                      "imageUrl": "images/ui/box.webp",
+                      "audioUrl": "sounds/correct.mp3"
+                    },
+                    "categories": [
+                      { "id": "cat_farm", "label": "مزرعة" },
+                      { "id": "cat_forest", "label": "غابة" },
+                      { "id": "cat_savanna", "label": "سافانا" }
+                    ],
+                    "items": [
+                  { "id": "it_cow", "text": "بقرة", "imageUrl": "images/cow-eat.jpeg", "audioUrl": "sounds/cow-mooing-343423.mp3" },
+{ "id": "it_sheep", "text": "خروف", "imageUrl": "images/sheep.webp", "audioUrl": "sounds/sheep_sound.mp3" },
+{ "id": "it_lion", "text": "أسد", "imageUrl": "images/lion.jpeg", "audioUrl": "sounds/lion_sound.mp3" }
+
+                    ],
+                    "answer": {
+                      "map": [
+                        { "itemId": "it_cow", "categoryId": "cat_farm" },
+                        { "itemId": "it_sheep", "categoryId": "cat_farm" },
+                        { "itemId": "it_lion", "categoryId": "cat_savanna" }
+                      ]
+                    }
+                  },
+                  {
+                    "id": "an_q_coloring",
+                    "type": "coloring",
+                    "prompt": {
+                      "text": "لوّن داخل شكل البقرة فقط",
+                      "imageUrl": "images/cow_coloring.PNG",
+                      "audioUrl":"sounds/correct.mp3"
+                    },
+                    "canvas": {
+                      "baseImageUrl": "images/cow_coloring.PNG",
+                      "maskImageUrl": "images/cow_coloring.PNG",
+                      "targetHintImageUrl": "images/cow_coloring.PNG"
+                    },
+           "successCriteria": { "coveragePercent": 0.05 }
+
+                  },
+                  {
+                    "id": "an_q_build_construct",
+                    "type": "build_construct",
+                    "prompt": {
+                      "text": "كوّن كلمة: بقرة",
+                      "imageUrl": "images/ui/letters.webp",
+                      "audioUrl": "sounds/correct.mp3"
+                    },
+                    "tiles": [
+                      { "id": "b1", "text": "ب" },
+                      { "id": "b2", "text": "ق" },
+                      { "id": "b3", "text": "ر" },
+                      { "id": "b4", "text": "ة" }
+                    ],
+                    "answer": { "text": "بقرة" }
+                  }
+                ]
+              }
+            }
+          ]
+        },
+        {
+          "sectionId": "shapes",
+          "sectionTitle": "الأشكال",
+          "sectionDesc": "تعلّم الأشكال الأساسية",
+          "sectionIcon": "🧩",
+          "lessons": [
+            {
+              "lessonId": "shapes_basics_alltypes",
+              "title": "الأشكال (بطاقات + تفاعلات)",
+              "desc": "٣ عناصر + بطاقات + جميع أنواع الأسئلة التفاعلية",
+              "videoUrl": "videos/pre/shapes-basics.mp4",
+              "items": [
+                {
+                  "itemId": "circle",
+                  "front": {
+                    "text": "دائرة",
+                    "title": "شكل دائري",
+                    "desc": "مثل: الشمس",
+                    "imageUrl": "images/shapes/circle.webp",
+                    "audioUrl": "https://example.com/audio/ar/shapes/circle-word.mp3"
+                  },
+                  "back": {
+                    "text": "⚪",
+                    "title": "الدائرة",
+                    "desc": "لا زوايا لها",
+                    "imageUrl": "images/shapes/circle-photo.webp",
+                    "audioUrl": "https://example.com/audio/ar/shapes/circle-info.mp3"
+                  }
+                },
+                {
+                  "itemId": "square",
+                  "front": {
+                    "text": "مربع",
+                    "title": "شكل له ٤ أضلاع",
+                    "desc": "مثل: نافذة",
+                    "imageUrl": "images/shapes/square.webp",
+                    "audioUrl": "https://example.com/audio/ar/shapes/square-word.mp3"
+                  },
+                  "back": {
+                    "text": "⬜",
+                    "title": "المربع",
+                    "desc": "له ٤ زوايا",
+                    "imageUrl": "images/shapes/square-photo.webp",
+                    "audioUrl": "https://example.com/audio/ar/shapes/square-info.mp3"
+                  }
+                },
+                {
+                  "itemId": "triangle",
+                  "front": {
+                    "text": "مثلث",
+                    "title": "شكل له ٣ أضلاع",
+                    "desc": "مثل: لافتة",
+                    "imageUrl": "images/shapes/triangle.webp",
+                    "audioUrl": "https://example.com/audio/ar/shapes/triangle-word.mp3"
+                  },
+                  "back": {
+                    "text": "🔺",
+                    "title": "المثلث",
+                    "desc": "له ٣ زوايا",
+                    "imageUrl": "images/shapes/triangle-photo.webp",
+                    "audioUrl": "https://example.com/audio/ar/shapes/triangle-info.mp3"
+                  }
+                }
+              ],
+              "interactive": {
+                "feedbackAudio": {
+                  "correct": "https://example.com/audio/ui/correct.mp3",
+                  "wrong": "https://example.com/audio/ui/wrong.mp3"
+                },
+                "availableQuestionTypes": [
+                  "multiple_choice",
+                  "listen_choose",
+                  "match",
+                  "drag_drop",
+                  "ordering",
+                  "classification",
+                  "coloring",
+                  "build_construct",
+                  "trace_write"
+                ],
+                "flowByItem": {
+                  "circle": [
+                    "sh_q_multiple_choice",
+                    "sh_q_trace_write",
+                    "sh_q_listen_choose",
+                    "sh_q_match",
+                    "sh_q_drag_drop",
+                    "sh_q_ordering",
+                    "sh_q_classification",
+                    "sh_q_coloring",
+                    "sh_q_build_construct"
+                  ],
+                  "square": [
+                    "sh_q_trace_write",
+                    "sh_q_multiple_choice",
+                    "sh_q_listen_choose",
+                    "sh_q_match",
+                    "sh_q_drag_drop",
+                    "sh_q_ordering",
+                    "sh_q_classification",
+                    "sh_q_coloring",
+                    "sh_q_build_construct"
+                  ],
+                  "triangle": [
+                    "sh_q_trace_write",
+                    "sh_q_multiple_choice",
+                    "sh_q_listen_choose",
+                    "sh_q_match",
+                    "sh_q_drag_drop",
+                    "sh_q_ordering",
+                    "sh_q_classification",
+                    "sh_q_coloring",
+                    "sh_q_build_construct"
+                  ]
+                },
+                "questionBank": [
+                  {
+                    "id": "sh_q_trace_write",
+                    "type": "trace_write",
+                    "prompt": { "text": "اكتب كلمة: دائرة" },
+                    "trace": { "text": "دائرة", "svgUrl": "svgs/trace/daera.svg" },
+                    "canvas": { "width": 900, "height": 300 },
+                    "minInkPixels": 5400
+                  },
+                  {
+                    "id": "sh_q_multiple_choice",
+                    "type": "multiple_choice",
+                    "prompt": {
+                      "text": "اختر الشكل الذي يشبه الشمس",
+                      "imageUrl": "images/ui/question.webp",
+                      "audioUrl": "https://example.com/audio/ar/questions/shapes/q-sun-shape.mp3"
+                    },
+                    "choices": [
+                      { "id": "circle", "text": "دائرة", "imageUrl": "images/shapes/circle.webp", "audioUrl": "https://example.com/audio/ar/shapes/circle-word.mp3" },
+                      { "id": "square", "text": "مربع", "imageUrl": "images/shapes/square.webp", "audioUrl": "https://example.com/audio/ar/shapes/square-word.mp3" },
+                      { "id": "triangle", "text": "مثلث", "imageUrl": "images/shapes/triangle.webp", "audioUrl": "https://example.com/audio/ar/shapes/triangle-word.mp3" }
+                    ],
+                    "answer": { "choiceId": "circle" }
+                  },
+                  {
+                    "id": "sh_q_listen_choose",
+                    "type": "listen_choose",
+                    "prompt": {
+                      "text": "استمع ثم اختر: مثلث",
+                      "imageUrl": "images/ui/ear.webp",
+                      "audioUrl": "https://example.com/audio/ar/shapes/triangle-word.mp3"
+                    },
+                    "choices": [
+                      { "id": "triangle", "text": "🔺", "imageUrl": "images/shapes/triangle.webp", "audioUrl": "https://example.com/audio/ar/shapes/triangle-word.mp3" },
+                      { "id": "circle", "text": "⚪", "imageUrl": "images/shapes/circle.webp", "audioUrl": "https://example.com/audio/ar/shapes/circle-word.mp3" },
+                      { "id": "square", "text": "⬜", "imageUrl": "images/shapes/square.webp", "audioUrl": "https://example.com/audio/ar/shapes/square-word.mp3" }
+                    ],
+                    "answer": { "choiceId": "triangle" }
+                  },
+                  {
+                    "id": "sh_q_match",
+                    "type": "match",
+                    "prompt": {
+                      "text": "طابق الشكل مع اسمه",
+                      "imageUrl": "images/ui/match.webp",
+                      "audioUrl": "https://example.com/audio/ar/questions/shapes/q-match.mp3"
+                    },
+                    "left": [
+                      { "id": "l_circle", "text": "⚪", "imageUrl": "images/shapes/circle.webp" },
+                      { "id": "l_square", "text": "⬜", "imageUrl": "images/shapes/square.webp" },
+                      { "id": "l_triangle", "text": "🔺", "imageUrl": "images/shapes/triangle.webp" }
+                    ],
+                    "right": [
+                      { "id": "r_circle", "text": "دائرة", "audioUrl": "https://example.com/audio/ar/shapes/circle-word.mp3" },
+                      { "id": "r_square", "text": "مربع", "audioUrl": "https://example.com/audio/ar/shapes/square-word.mp3" },
+                      { "id": "r_triangle", "text": "مثلث", "audioUrl": "https://example.com/audio/ar/shapes/triangle-word.mp3" }
+                    ],
+                    "pairs": [
+                      { "leftId": "l_circle", "rightId": "r_circle" },
+                      { "leftId": "l_square", "rightId": "r_square" },
+                      { "leftId": "l_triangle", "rightId": "r_triangle" }
+                    ]
+                  },
+                  {
+                    "id": "sh_q_drag_drop",
+                    "type": "drag_drop",
+                    "prompt": {
+                      "text": "ضع اسم الشكل تحت رمزه",
+                      "imageUrl": "images/ui/drag.webp",
+                      "audioUrl": "https://example.com/audio/ar/questions/shapes/q-drag.mp3"
+                    },
+                    "draggable": [
+                      { "id": "d_circle", "text": "دائرة", "audioUrl": "https://example.com/audio/ar/shapes/circle-word.mp3" },
+                      { "id": "d_square", "text": "مربع", "audioUrl": "https://example.com/audio/ar/shapes/square-word.mp3" },
+                      { "id": "d_triangle", "text": "مثلث", "audioUrl": "https://example.com/audio/ar/shapes/triangle-word.mp3" }
+                    ],
+                    "targets": [
+                      { "id": "t_circle", "label": "⚪", "imageUrl": "images/shapes/circle.webp" },
+                      { "id": "t_square", "label": "⬜", "imageUrl": "images/shapes/square.webp" },
+                      { "id": "t_triangle", "label": "🔺", "imageUrl": "images/shapes/triangle.webp" }
+                    ],
+                    "map": [
+                      { "dragId": "d_circle", "targetId": "t_circle" },
+                      { "dragId": "d_square", "targetId": "t_square" },
+                      { "dragId": "d_triangle", "targetId": "t_triangle" }
+                    ]
+                  },
+                  {
+                    "id": "sh_q_ordering",
+                    "type": "ordering",
+                    "prompt": {
+                      "text": "رتّب الأشكال حسب عدد الزوايا (الأقل أولًا)",
+                      "imageUrl": "images/ui/order.webp",
+                      "audioUrl": "https://example.com/audio/ar/questions/shapes/q-order-corners.mp3"
+                    },
+                    "tiles": [
+                      { "id": "o_circle", "text": "⚪", "imageUrl": "images/shapes/circle.webp", "audioUrl": "https://example.com/audio/ar/shapes/circle-word.mp3" },
+                      { "id": "o_triangle", "text": "🔺", "imageUrl": "images/shapes/triangle.webp", "audioUrl": "https://example.com/audio/ar/shapes/triangle-word.mp3" },
+                      { "id": "o_square", "text": "⬜", "imageUrl": "images/shapes/square.webp", "audioUrl": "https://example.com/audio/ar/shapes/square-word.mp3" }
+                    ],
+                    "answer": { "orderedIds": ["o_circle", "o_triangle", "o_square"] }
+                  },
+                  {
+                    "id": "sh_q_classification",
+                    "type": "classification",
+                    "prompt": {
+                      "text": "صنّف الأشكال: له زوايا / لا زوايا",
+                      "imageUrl": "images/ui/box.webp",
+                      "audioUrl": "https://example.com/audio/ar/questions/shapes/q-classify.mp3"
+                    },
+                    "categories": [
+                      { "id": "cat_corners_yes", "label": "له زوايا" },
+                      { "id": "cat_corners_no", "label": "لا زوايا" }
+                    ],
+                    "items": [
+                      { "id": "it_circle", "text": "⚪", "imageUrl": "images/shapes/circle.webp", "audioUrl": "https://example.com/audio/ar/shapes/circle-word.mp3" },
+                      { "id": "it_square", "text": "⬜", "imageUrl": "images/shapes/square.webp", "audioUrl": "https://example.com/audio/ar/shapes/square-word.mp3" },
+                      { "id": "it_triangle", "text": "🔺", "imageUrl": "images/shapes/triangle.webp", "audioUrl": "https://example.com/audio/ar/shapes/triangle-word.mp3" }
+                    ],
+                    "answer": {
+                      "map": [
+                        { "itemId": "it_circle", "categoryId": "cat_corners_no" },
+                        { "itemId": "it_square", "categoryId": "cat_corners_yes" },
+                        { "itemId": "it_triangle", "categoryId": "cat_corners_yes" }
+                      ]
+                    }
+                  },
+                  {
+                    "id": "sh_q_coloring",
+                    "type": "coloring",
+                    "prompt": {
+                      "text": "لوّن داخل شكل الدائرة فقط",
+                      "imageUrl": "images/ui/color.webp",
+                      "audioUrl": "sounds/correct.mp3"
+                    },
+                    "canvas": {
+                      "baseImageUrl": "images/coloring/circle-outline.webp",
+                      "maskImageUrl": "images/coloring/circle-mask.webp",
+                      "targetHintImageUrl": "images/coloring/circle-hint.webp"
+                    },
+                    "successCriteria": { "coveragePercent": 0.6 }
+                  },
+                  {
+                    "id": "sh_q_build_construct",
+                    "type": "build_construct",
+                    "prompt": {
+                      "text": "كوّن كلمة: مربع",
+                      "imageUrl": "images/ui/letters.webp",
+                      "audioUrl": "sounds/correct.mp3"
+                    },
+                    "tiles": [
+                      { "id": "sb1", "text": "م" },
+                      { "id": "sb2", "text": "ر" },
+                      { "id": "sb3", "text": "ب" },
+                      { "id": "sb4", "text": "ع" }
+                    ],
+                    "answer": { "text": "مربع" }
+                  }
+                ]
+              }
+            }
+          ]
+        },
+        {
+          "sectionId": "colors",
+          "sectionTitle": "الألوان",
+          "sectionDesc": "تعلّم الألوان الأساسية",
+          "sectionIcon": "🎨",
+          "lessons": [
+            {
+              "lessonId": "colors_basics_alltypes",
+              "title": "الألوان (بطاقات + تفاعلات)",
+              "desc": "٣ عناصر + بطاقات + جميع أنواع الأسئلة التفاعلية",
+              "videoUrl": "videos/pre/colors-basics.mp4",
+              "items": [
+                {
+                  "itemId": "red",
+                  "front": {
+                    "text": "أحمر",
+                    "title": "لون التفاح",
+                    "desc": "لون التفاح والورد",
+                    "imageUrl": "images/colors/red.webp",
+                    "audioUrl": "https://example.com/audio/ar/colors/red-word.mp3"
+                  },
+                  "back": {
+                    "text": "🔴",
+                    "title": "الأحمر",
+                    "desc": "لون قوي وواضح",
+                    "imageUrl": "images/colors/red-photo.webp",
+                    "audioUrl": "https://example.com/audio/ar/colors/red-info.mp3"
+                  }
+                },
+                {
+                  "itemId": "blue",
+                  "front": {
+                    "text": "أزرق",
+                    "title": "لون السماء",
+                    "desc": "لون السماء والبحر",
+                    "imageUrl": "images/colors/blue.webp",
+                    "audioUrl": "https://example.com/audio/ar/colors/blue-word.mp3"
+                  },
+                  "back": {
+                    "text": "🔵",
+                    "title": "الأزرق",
+                    "desc": "لون هادئ",
+                    "imageUrl": "images/colors/blue-photo.webp",
+                    "audioUrl": "https://example.com/audio/ar/colors/blue-info.mp3"
+                  }
+                },
+                {
+                  "itemId": "yellow",
+                  "front": {
+                    "text": "أصفر",
+                    "title": "لون الشمس",
+                    "desc": "لون الشمس والموز",
+                    "imageUrl": "images/colors/yellow.webp",
+                    "audioUrl": "https://example.com/audio/ar/colors/yellow-word.mp3"
+                  },
+                  "back": {
+                    "text": "🟡",
+                    "title": "الأصفر",
+                    "desc": "لون مشرق",
+                    "imageUrl": "images/colors/yellow-photo.webp",
+                    "audioUrl": "https://example.com/audio/ar/colors/yellow-info.mp3"
+                  }
+                }
+              ],
+              "interactive": {
+                "feedbackAudio": {
+                  "correct": "sounds/correct.mp3",
+                  "wrong": "sounds/wrong.mp3"
+                },
+                "availableQuestionTypes": [
+                  "multiple_choice",
+                  "listen_choose",
+                  "match",
+                  "drag_drop",
+                  "ordering",
+                  "classification",
+                  "coloring",
+                  "build_construct",
+                  "trace_write"
+                ],
+                "flowByItem": {
+                  "red": [
+                    "co_q_trace_write",
+                    "co_q_multiple_choice",
+                    "co_q_listen_choose",
+                    "co_q_match",
+                    "co_q_drag_drop",
+                    "co_q_ordering",
+                    "co_q_classification",
+                    "co_q_coloring",
+                    "co_q_build_construct"
+                  ],
+                  "blue": [
+                    "co_q_trace_write",
+                    "co_q_multiple_choice",
+                    "co_q_listen_choose",
+                    "co_q_match",
+                    "co_q_drag_drop",
+                    "co_q_ordering",
+                    "co_q_classification",
+                    "co_q_coloring",
+                    "co_q_build_construct"
+                  ],
+                  "yellow": [
+                    "co_q_trace_write",
+                    "co_q_multiple_choice",
+                    "co_q_listen_choose",
+                    "co_q_match",
+                    "co_q_drag_drop",
+                    "co_q_ordering",
+                    "co_q_classification",
+                    "co_q_coloring",
+                    "co_q_build_construct"
+                  ]
+                },
+                "questionBank": [
+                  {
+                    "id": "co_q_trace_write",
+                    "type": "trace_write",
+                    "prompt": { "text": "اكتب كلمة: أحمر" },
+                    "trace": { "text": "أحمر", "svgUrl": "svgs/trace/ahmar.svg" },
+                    "canvas": { "width": 900, "height": 300 },
+                    "minInkPixels": 5400
+                  },
+                  {
+                    "id": "co_q_multiple_choice",
+                    "type": "multiple_choice",
+                    "prompt": {
+                      "text": "اختر اللون الأحمر",
+                      "imageUrl": "images/ui/palette.webp",
+                      "audioUrl": "sounds/correct.mp3"
+                    },
+                    "choices": [
+                      { "id": "red", "text": "🔴", "imageUrl": "images/colors/red.webp", "audioUrl": "https://example.com/audio/ar/colors/red-word.mp3" },
+                      { "id": "blue", "text": "🔵", "imageUrl": "images/colors/blue.webp", "audioUrl": "https://example.com/audio/ar/colors/blue-word.mp3" },
+                      { "id": "yellow", "text": "🟡", "imageUrl": "images/colors/yellow.webp", "audioUrl": "https://example.com/audio/ar/colors/yellow-word.mp3" }
+                    ],
+                    "answer": { "choiceId": "red" }
+                  },
+                  {
+                    "id": "co_q_listen_choose",
+                    "type": "listen_choose",
+                    "prompt": {
+                      "text": "استمع ثم اختر اللون الذي يُقال",
+                      "imageUrl": "images/ui/ear.webp",
+                      "audioUrl": "sounds/correct.mp3"
+                    },
+                    "choices": [
+                      { "id": "blue", "text": "🔵", "imageUrl": "images/colors/blue.webp", "audioUrl": "https://example.com/audio/ar/colors/blue-word.mp3" },
+                      { "id": "red", "text": "🔴", "imageUrl": "images/colors/red.webp", "audioUrl": "https://example.com/audio/ar/colors/red-word.mp3" },
+                      { "id": "yellow", "text": "🟡", "imageUrl": "images/colors/yellow.webp", "audioUrl": "https://example.com/audio/ar/colors/yellow-word.mp3" }
+                    ],
+                    "answer": { "choiceId": "blue" }
+                  },
+                  {
+                    "id": "co_q_match",
+                    "type": "match",
+                    "prompt": {
+                      "text": "طابق اللون مع اسمه",
+                      "imageUrl": "images/ui/match.webp",
+                      "audioUrl": "sounds/correct.mp3"
+                    },
+                    "left": [
+                      { "id": "lc_red", "text": "🔴", "imageUrl": "images/colors/red.webp" },
+                      { "id": "lc_blue", "text": "🔵", "imageUrl": "images/colors/blue.webp" },
+                      { "id": "lc_yellow", "text": "🟡", "imageUrl": "images/colors/yellow.webp" }
+                    ],
+                    "right": [
+                      { "id": "rc_red", "text": "أحمر", "audioUrl": "https://example.com/audio/ar/colors/red-word.mp3" },
+                      { "id": "rc_blue", "text": "أزرق", "audioUrl": "https://example.com/audio/ar/colors/blue-word.mp3" },
+                      { "id": "rc_yellow", "text": "أصفر", "audioUrl": "https://example.com/audio/ar/colors/yellow-word.mp3" }
+                    ],
+                    "pairs": [
+                      { "leftId": "lc_red", "rightId": "rc_red" },
+                      { "leftId": "lc_blue", "rightId": "rc_blue" },
+                      { "leftId": "lc_yellow", "rightId": "rc_yellow" }
+                    ]
+                  },
+                  {
+                    "id": "co_q_drag_drop",
+                    "type": "drag_drop",
+                    "prompt": {
+                      "text": "ضع اسم اللون تحت دائرته",
+                      "imageUrl": "images/ui/drag.webp",
+                      "audioUrl":"sounds/correct.mp3"
+                    },
+                    "draggable": [
+                      { "id": "d_red", "text": "أحمر", "audioUrl": "https://example.com/audio/ar/colors/red-word.mp3" },
+                      { "id": "d_blue", "text": "أزرق", "audioUrl": "https://example.com/audio/ar/colors/blue-word.mp3" },
+                      { "id": "d_yellow", "text": "أصفر", "audioUrl": "https://example.com/audio/ar/colors/yellow-word.mp3" }
+                    ],
+                    "targets": [
+                      { "id": "t_red", "label": "🔴", "imageUrl": "images/colors/red.webp" },
+                      { "id": "t_blue", "label": "🔵", "imageUrl": "images/colors/blue.webp" },
+                      { "id": "t_yellow", "label": "🟡", "imageUrl": "images/colors/yellow.webp" }
+                    ],
+                    "map": [
+                      { "dragId": "d_red", "targetId": "t_red" },
+                      { "dragId": "d_blue", "targetId": "t_blue" },
+                      { "dragId": "d_yellow", "targetId": "t_yellow" }
+                    ]
+                  },
+                  {
+                    "id": "co_q_ordering",
+                    "type": "ordering",
+                    "prompt": {
+                      "text": "رتّب الألوان حسب إشارة المرور: أحمر ثم أصفر ثم أزرق",
+                      "imageUrl": "images/ui/order.webp",
+                      "audioUrl": "sounds/correct.mp3"
+                    },
+                    "tiles": [
+                      { "id": "o_red", "text": "🔴", "imageUrl": "images/colors/red.webp", "audioUrl": "https://example.com/audio/ar/colors/red-word.mp3" },
+                      { "id": "o_yellow", "text": "🟡", "imageUrl": "images/colors/yellow.webp", "audioUrl": "https://example.com/audio/ar/colors/yellow-word.mp3" },
+                      { "id": "o_blue", "text": "🔵", "imageUrl": "images/colors/blue.webp", "audioUrl": "https://example.com/audio/ar/colors/blue-word.mp3" }
+                    ],
+                    "answer": { "orderedIds": ["o_red", "o_yellow", "o_blue"] }
+                  },
+                  {
+                    "id": "co_q_classification",
+                    "type": "classification",
+                    "prompt": {
+                      "text": "صنّف الألوان: دافئة / باردة",
+                      "imageUrl": "images/ui/box.webp",
+                      "audioUrl": "https://example.com/audio/ar/questions/colors/q-classify.mp3"
+                    },
+                    "categories": [
+                      { "id": "cat_warm", "label": "دافئة" },
+                      { "id": "cat_cool", "label": "باردة" }
+                    ],
+                    "items": [
+                      { "id": "it_red", "text": "🔴", "imageUrl": "images/colors/red.webp", "audioUrl": "https://example.com/audio/ar/colors/red-word.mp3" },
+                      { "id": "it_yellow", "text": "🟡", "imageUrl": "images/colors/yellow.webp", "audioUrl": "https://example.com/audio/ar/colors/yellow-word.mp3" },
+                      { "id": "it_blue", "text": "🔵", "imageUrl": "images/colors/blue.webp", "audioUrl": "https://example.com/audio/ar/colors/blue-word.mp3" }
+                    ],
+                    "answer": {
+                      "map": [
+                        { "itemId": "it_red", "categoryId": "cat_warm" },
+                        { "itemId": "it_yellow", "categoryId": "cat_warm" },
+                        { "itemId": "it_blue", "categoryId": "cat_cool" }
+                      ]
+                    }
+                  },
+                  {
+                    "id": "co_q_coloring",
+                    "type": "coloring",
+                    "prompt": {
+                      "text": "لوّن التفاحة بالأحمر داخل الشكل فقط",
+                      "imageUrl": "images/ui/color.webp",
+                      "audioUrl": "https://example.com/audio/ar/questions/colors/q-color-apple.mp3"
+                    },
+                    "canvas": {
+                      "baseImageUrl": "images/coloring/apple-outline.webp",
+                      "maskImageUrl": "images/coloring/apple-mask.webp",
+                      "targetHintImageUrl": "images/coloring/apple-hint.webp"
+                    },
+                    "successCriteria": { "coveragePercent": 0.6 }
+                  },
+                  {
+                    "id": "co_q_build_construct",
+                    "type": "build_construct",
+                    "prompt": {
+                      "text": "كوّن كلمة: أصفر",
+                      "imageUrl": "images/ui/letters.webp",
+                      "audioUrl": "https://example.com/audio/ar/questions/colors/q-build-yellow.mp3"
+                    },
+                    "tiles": [
+                      { "id": "cy1", "text": "أ" },
+                      { "id": "cy2", "text": "ص" },
+                      { "id": "cy3", "text": "ف" },
+                      { "id": "cy4", "text": "ر" }
+                    ],
+                    "answer": { "text": "أصفر" }
+                  }
+                ]
+              }
+            }
+          ]
+        },
+        {
+          "sectionId": "letters",
+          "sectionTitle": "الحروف",
+          "sectionDesc": "تعلّم حروف عربية سهلة",
+          "sectionIcon": "🔤",
+          "lessons": [
+            {
+              "lessonId": "letters_basics_alltypes",
+              "title": "الحروف (بطاقات + تفاعلات)",
+              "desc": "٣ عناصر + بطاقات + جميع أنواع الأسئلة التفاعلية",
+              "videoUrl": "videos/pre/letters-basics.mp4",
+              "items": [
+                {
+                  "itemId": "alef",
+                  "front": {
+                    "text": "أ",
+                    "title": "حرف الألف",
+                    "desc": "أ مثل: أسد",
+                    "imageUrl": "images/letters/alef.webp",
+                    "audioUrl": "https://example.com/audio/ar/letters/alef-word.mp3"
+                  },
+                  "back": {
+                    "text": "أ",
+                    "title": "الألف",
+                    "desc": "حرف بدون نقاط",
+                    "imageUrl": "images/letters/alef-card.webp",
+                    "audioUrl": "https://example.com/audio/ar/letters/alef-info.mp3"
+                  }
+                },
+                {
+                  "itemId": "baa",
+                  "front": {
+                    "text": "ب",
+                    "title": "حرف الباء",
+                    "desc": "ب مثل: باب",
+                    "imageUrl": "images/letters/baa.webp",
+                    "audioUrl": "https://example.com/audio/ar/letters/baa-word.mp3"
+                  },
+                  "back": {
+                    "text": "ب",
+                    "title": "الباء",
+                    "desc": "له نقطة واحدة",
+                    "imageUrl": "images/letters/baa-card.webp",
+                    "audioUrl": "https://example.com/audio/ar/letters/baa-info.mp3"
+                  }
+                },
+                {
+                  "itemId": "taa",
+                  "front": {
+                    "text": "ت",
+                    "title": "حرف التاء",
+                    "desc": "ت مثل: تمر",
+                    "imageUrl": "images/letters/taa.webp",
+                    "audioUrl": "https://example.com/audio/ar/letters/taa-word.mp3"
+                  },
+                  "back": {
+                    "text": "ت",
+                    "title": "التاء",
+                    "desc": "له نقطتان",
+                    "imageUrl": "images/letters/taa-card.webp",
+                    "audioUrl": "https://example.com/audio/ar/letters/taa-info.mp3"
+                  }
+                }
+              ],
+              "interactive": {
+                "feedbackAudio": {
+                  "correct": "https://example.com/audio/ui/correct.mp3",
+                  "wrong": "https://example.com/audio/ui/wrong.mp3"
+                },
+                "availableQuestionTypes": [
+                  "multiple_choice",
+                  "listen_choose",
+                  "match",
+                  "drag_drop",
+                  "ordering",
+                  "classification",
+                  "coloring",
+                  "build_construct",
+                  "trace_write"
+                ],
+                "flowByItem": {
+                  "alef": [
+                    "le_q_trace_write",
+                    "le_q_multiple_choice",
+                    "le_q_listen_choose",
+                    "le_q_match",
+                    "le_q_drag_drop",
+                    "le_q_ordering",
+                    "le_q_classification",
+                    "le_q_coloring",
+                    "le_q_build_construct"
+                  ],
+                  "baa": [
+                    "le_q_trace_write",
+                    "le_q_multiple_choice",
+                    "le_q_listen_choose",
+                    "le_q_match",
+                    "le_q_drag_drop",
+                    "le_q_ordering",
+                    "le_q_classification",
+                    "le_q_coloring",
+                    "le_q_build_construct"
+                  ],
+                  "taa": [
+                    "le_q_trace_write",
+                    "le_q_multiple_choice",
+                    "le_q_listen_choose",
+                    "le_q_match",
+                    "le_q_drag_drop",
+                    "le_q_ordering",
+                    "le_q_classification",
+                    "le_q_coloring",
+                    "le_q_build_construct"
+                  ]
+                },
+                "questionBank": [
+                  {
+                    "id": "le_q_trace_write",
+                    "type": "trace_write",
+                    "prompt": { "text": "اكتب فوق الحرف: ب" },
+                    "trace": { "text": "ب", "svgUrl": "svgs/trace/baa.svg" },
+                    "canvas": { "width": 900, "height": 300 },
+                    "minInkPixels": 5400
+                  },
+                  {
+                    "id": "le_q_multiple_choice",
+                    "type": "multiple_choice",
+                    "prompt": {
+                      "text": "اختر حرف الباء (ب)",
+                      "imageUrl": "images/ui/letters.webp",
+                      "audioUrl": "https://example.com/audio/ar/questions/letters/q-choose-baa.mp3"
+                    },
+                    "choices": [
+                      { "id": "alef", "letter": "أ", "audioUrl": "https://example.com/audio/ar/letters/alef-word.mp3" },
+                      { "id": "baa", "letter": "ب", "audioUrl": "https://example.com/audio/ar/letters/baa-word.mp3" },
+                      { "id": "taa", "letter": "ت", "audioUrl": "https://example.com/audio/ar/letters/taa-word.mp3" }
+                    ],
+                    "answer": { "choiceId": "baa" }
+                  },
+                  {
+                    "id": "le_q_listen_choose",
+                    "type": "listen_choose",
+                    "prompt": {
+                      "text": "استمع ثم اختر حرف (أ)",
+                      "imageUrl": "images/ui/ear.webp",
+                      "audioUrl": "https://example.com/audio/ar/letters/alef-word.mp3"
+                    },
+                    "choices": [
+                      { "id": "alef", "letter": "أ", "audioUrl": "https://example.com/audio/ar/letters/alef-word.mp3" },
+                      { "id": "baa", "letter": "ب", "audioUrl": "https://example.com/audio/ar/letters/baa-word.mp3" },
+                      { "id": "taa", "letter": "ت", "audioUrl": "https://example.com/audio/ar/letters/taa-word.mp3" }
+                    ],
+                    "answer": { "choiceId": "alef" }
+                  },
+                  {
+                    "id": "le_q_match",
+                    "type": "match",
+                    "prompt": {
+                      "text": "طابق الحرف مع اسمه",
+                      "imageUrl": "images/ui/match.webp",
+                      "audioUrl": "https://example.com/audio/ar/questions/letters/q-match.mp3"
+                    },
+                    "left": [
+                      { "id": "l_alef", "text": "أ" },
+                      { "id": "l_baa", "text": "ب" },
+                      { "id": "l_taa", "text": "ت" }
+                    ],
+                    "right": [
+                      { "id": "r_alef", "text": "ألف", "audioUrl": "https://example.com/audio/ar/letters/alef-word.mp3" },
+                      { "id": "r_baa", "text": "باء", "audioUrl": "https://example.com/audio/ar/letters/baa-word.mp3" },
+                      { "id": "r_taa", "text": "تاء", "audioUrl": "https://example.com/audio/ar/letters/taa-word.mp3" }
+                    ],
+                    "pairs": [
+                      { "leftId": "l_alef", "rightId": "r_alef" },
+                      { "leftId": "l_baa", "rightId": "r_baa" },
+                      { "leftId": "l_taa", "rightId": "r_taa" }
+                    ]
+                  },
+                  {
+                    "id": "le_q_drag_drop",
+                    "type": "drag_drop",
+                    "prompt": {
+                      "text": "ضع الحرف في بداية الكلمة الصحيحة",
+                      "imageUrl": "images/ui/drag.webp",
+                      "audioUrl": "https://example.com/audio/ar/questions/letters/q-drag.mp3"
+                    },
+                    "draggable": [
+                      { "id": "dl_baa", "text": "ب", "audioUrl": "https://example.com/audio/ar/letters/baa-word.mp3" },
+                      { "id": "dl_alef", "text": "أ", "audioUrl": "https://example.com/audio/ar/letters/alef-word.mp3" },
+                      { "id": "dl_taa", "text": "ت", "audioUrl": "https://example.com/audio/ar/letters/taa-word.mp3" }
+                    ],
+                    "targets": [
+                      { "id": "tw_bab", "label": "باب" },
+                      { "id": "tw_asad", "label": "أسد" },
+                      { "id": "tw_tamr", "label": "تمر" }
+                    ],
+                    "map": [
+                      { "dragId": "dl_baa", "targetId": "tw_bab" },
+                      { "dragId": "dl_alef", "targetId": "tw_asad" },
+                      { "dragId": "dl_taa", "targetId": "tw_tamr" }
+                    ]
+                  },
+                  {
+                    "id": "le_q_ordering",
+                    "type": "ordering",
+                    "prompt": {
+                      "text": "رتّب الحروف: أ ثم ب ثم ت",
+                      "imageUrl": "images/ui/order.webp",
+                      "audioUrl": "https://example.com/audio/ar/questions/letters/q-order.mp3"
+                    },
+                    "tiles": [
+                      { "id": "oa", "letter": "أ", "audioUrl": "https://example.com/audio/ar/letters/alef-word.mp3" },
+                      { "id": "ob", "letter": "ب", "audioUrl": "https://example.com/audio/ar/letters/baa-word.mp3" },
+                      { "id": "ot", "letter": "ت", "audioUrl": "https://example.com/audio/ar/letters/taa-word.mp3" }
+                    ],
+                    "answer": { "orderedIds": ["oa", "ob", "ot"] }
+                  },
+                  {
+                    "id": "le_q_classification",
+                    "type": "classification",
+                    "prompt": {
+                      "text": "صنّف الحروف: منقوط / غير منقوط",
+                      "imageUrl": "images/ui/box.webp",
+                      "audioUrl": "https://example.com/audio/ar/questions/letters/q-classify.mp3"
+                    },
+                    "categories": [
+                      { "id": "cat_dotted", "label": "منقوط" },
+                      { "id": "cat_plain", "label": "غير منقوط" }
+                    ],
+                    "items": [
+                      { "id": "it_alef", "letter": "أ", "audioUrl": "https://example.com/audio/ar/letters/alef-word.mp3" },
+                      { "id": "it_baa", "letter": "ب", "audioUrl": "https://example.com/audio/ar/letters/baa-word.mp3" },
+                      { "id": "it_taa", "letter": "ت", "audioUrl": "https://example.com/audio/ar/letters/taa-word.mp3" }
+                    ],
+                    "answer": {
+                      "map": [
+                        { "itemId": "it_alef", "categoryId": "cat_plain" },
+                        { "itemId": "it_baa", "categoryId": "cat_dotted" },
+                        { "itemId": "it_taa", "categoryId": "cat_dotted" }
+                      ]
+                    }
+                  },
+                  {
+                    "id": "le_q_coloring",
+                    "type": "coloring",
+                    "prompt": {
+                      "text": "لوّن داخل حرف (ب) فقط",
+                      "imageUrl": "images/ui/color.webp",
+                      "audioUrl": "https://example.com/audio/ar/questions/letters/q-color-baa.mp3"
+                    },
+                    "canvas": {
+                      "baseImageUrl": "images/coloring/baa-outline.webp",
+                      "maskImageUrl": "images/coloring/baa-mask.webp",
+                      "targetHintImageUrl": "images/coloring/baa-hint.webp"
+                    },
+                    "successCriteria": { "coveragePercent": 6 }
+                  },
+                  {
+                    "id": "le_q_build_construct",
+                    "type": "build_construct",
+                    "prompt": {
+                      "text": "كوّن كلمة: باب",
+                      "imageUrl": "images/ui/letters.webp",
+                      "audioUrl": "https://example.com/audio/ar/questions/letters/q-build-bab.mp3"
+                    },
+                    "tiles": [
+                      { "id": "bb1", "text": "ب" },
+                      { "id": "bb2", "text": "ا" },
+                      { "id": "bb3", "text": "ب" }
+                    ],
+                    "answer": { "text": "باب" }
+                  }
+                ]
+              }
+            }
+          ]
+        },
+        {
+          "sectionId": "numbers",
+          "sectionTitle": "الأرقام",
+          "sectionDesc": "تعلّم الأرقام من ١ إلى ٣",
+          "sectionIcon": "🔢",
+          "lessons": [
+            {
+              "lessonId": "numbers_1to3_alltypes",
+              "title": "الأرقام ١ - ٣ (بطاقات + تفاعلات)",
+              "desc": "٣ عناصر + بطاقات + جميع أنواع الأسئلة التفاعلية",
+              "videoUrl": "videos/pre/numbers-1to3.mp4",
+              "items": [
+                {
+                  "itemId": "one",
+                  "front": {
+                    "text": "١",
+                    "title": "واحد",
+                    "desc": "مثل: تفاحة واحدة",
+                    "imageUrl": "images/numbers/one.webp",
+                    "audioUrl": "https://example.com/audio/ar/numbers/one-word.mp3"
+                  },
+                  "back": {
+                    "text": "١",
+                    "title": "الرقم واحد",
+                    "desc": "نعدّ: واحد",
+                    "imageUrl": "images/numbers/one-photo.webp",
+                    "audioUrl": "https://example.com/audio/ar/numbers/one-info.mp3"
+                  }
+                },
+                {
+                  "itemId": "two",
+                  "front": {
+                    "text": "٢",
+                    "title": "اثنان",
+                    "desc": "مثل: عينان",
+                    "imageUrl": "images/numbers/two.webp",
+                    "audioUrl": "https://example.com/audio/ar/numbers/two-word.mp3"
+                  },
+                  "back": {
+                    "text": "٢",
+                    "title": "الرقم اثنان",
+                    "desc": "نعدّ: اثنان",
+                    "imageUrl": "images/numbers/two-photo.webp",
+                    "audioUrl": "https://example.com/audio/ar/numbers/two-info.mp3"
+                  }
+                },
+                {
+                  "itemId": "three",
+                  "front": {
+                    "text": "٣",
+                    "title": "ثلاثة",
+                    "desc": "مثل: ثلاث كرات",
+                    "imageUrl": "images/numbers/three.webp",
+                    "audioUrl": "https://example.com/audio/ar/numbers/three-word.mp3"
+                  },
+                  "back": {
+                    "text": "٣",
+                    "title": "الرقم ثلاثة",
+                    "desc": "نعدّ: ثلاثة",
+                    "imageUrl": "images/numbers/three-photo.webp",
+                    "audioUrl": "https://example.com/audio/ar/numbers/three-info.mp3"
+                  }
+                }
+              ],
+              "interactive": {
+                "feedbackAudio": {
+                  "correct": "https://example.com/audio/ui/correct.mp3",
+                  "wrong": "https://example.com/audio/ui/wrong.mp3"
+                },
+                "availableQuestionTypes": [
+                  "multiple_choice",
+                  "listen_choose",
+                  "match",
+                  "drag_drop",
+                  "ordering",
+                  "classification",
+                  "coloring",
+                  "build_construct",
+                  "trace_write"
+                ],
+                "flowByItem": {
+                  "one": [
+                    "nu_q_trace_write",
+                    "nu_q_multiple_choice",
+                    "nu_q_listen_choose",
+                    "nu_q_match",
+                    "nu_q_drag_drop",
+                    "nu_q_ordering",
+                    "nu_q_classification",
+                    "nu_q_coloring",
+                    "nu_q_build_construct"
+                  ],
+                  "two": [
+                    "nu_q_trace_write",
+                    "nu_q_multiple_choice",
+                    "nu_q_listen_choose",
+                    "nu_q_match",
+                    "nu_q_drag_drop",
+                    "nu_q_ordering",
+                    "nu_q_classification",
+                    "nu_q_coloring",
+                    "nu_q_build_construct"
+                  ],
+                  "three": [
+                    "nu_q_trace_write",
+                    "nu_q_multiple_choice",
+                    "nu_q_listen_choose",
+                    "nu_q_match",
+                    "nu_q_drag_drop",
+                    "nu_q_ordering",
+                    "nu_q_classification",
+                    "nu_q_coloring",
+                    "nu_q_build_construct"
+                  ]
+                },
+                "questionBank": [
+                  {
+                    "id": "nu_q_trace_write",
+                    "type": "trace_write",
+                    "prompt": { "text": "اكتب الرقم: ٢" },
+                    "trace": { "text": "٢", "svgUrl": "svgs/trace/2-arabic.svg" },
+                    "canvas": { "width": 900, "height": 300 },
+                    "minInkPixels": 5400
+                  },
+                  {
+                    "id": "nu_q_multiple_choice",
+                    "type": "multiple_choice",
+                    "prompt": {
+                      "text": "اختر الرقم (٣)",
+                      "imageUrl": "images/ui/question.webp",
+                      "audioUrl": "https://example.com/audio/ar/questions/numbers/q-choose-3.mp3"
+                    },
+                    "choices": [
+                      { "id": "one", "text": "١", "imageUrl": "images/numbers/one.webp", "audioUrl": "https://example.com/audio/ar/numbers/one-word.mp3" },
+                      { "id": "two", "text": "٢", "imageUrl": "images/numbers/two.webp", "audioUrl": "https://example.com/audio/ar/numbers/two-word.mp3" },
+                      { "id": "three", "text": "٣", "imageUrl": "images/numbers/three.webp", "audioUrl": "https://example.com/audio/ar/numbers/three-word.mp3" }
+                    ],
+                    "answer": { "choiceId": "three" }
+                  },
+                  {
+                    "id": "nu_q_listen_choose",
+                    "type": "listen_choose",
+                    "prompt": {
+                      "text": "استمع ثم اختر الرقم الذي يُقال",
+                      "imageUrl": "images/ui/ear.webp",
+                      "audioUrl": "https://example.com/audio/ar/numbers/one-word.mp3"
+                    },
+                    "choices": [
+                      { "id": "one", "text": "١", "imageUrl": "images/numbers/one.webp", "audioUrl": "https://example.com/audio/ar/numbers/one-word.mp3" },
+                      { "id": "two", "text": "٢", "imageUrl": "images/numbers/two.webp", "audioUrl": "https://example.com/audio/ar/numbers/two-word.mp3" },
+                      { "id": "three", "text": "٣", "imageUrl": "images/numbers/three.webp", "audioUrl": "https://example.com/audio/ar/numbers/three-word.mp3" }
+                    ],
+                    "answer": { "choiceId": "one" }
+                  },
+                  {
+                    "id": "nu_q_match",
+                    "type": "match",
+                    "prompt": {
+                      "text": "طابق الرقم مع اسمه",
+                      "imageUrl": "images/ui/match.webp",
+                      "audioUrl": "https://example.com/audio/ar/questions/numbers/q-match.mp3"
+                    },
+                    "left": [
+                      { "id": "l_1", "text": "١" },
+                      { "id": "l_2", "text": "٢" },
+                      { "id": "l_3", "text": "٣" }
+                    ],
+                    "right": [
+                      { "id": "r_1", "text": "واحد", "audioUrl": "https://example.com/audio/ar/numbers/one-word.mp3" },
+                      { "id": "r_2", "text": "اثنان", "audioUrl": "https://example.com/audio/ar/numbers/two-word.mp3" },
+                      { "id": "r_3", "text": "ثلاثة", "audioUrl": "https://example.com/audio/ar/numbers/three-word.mp3" }
+                    ],
+                    "pairs": [
+                      { "leftId": "l_1", "rightId": "r_1" },
+                      { "leftId": "l_2", "rightId": "r_2" },
+                      { "leftId": "l_3", "rightId": "r_3" }
+                    ]
+                  },
+                  {
+                    "id": "nu_q_drag_drop",
+                    "type": "drag_drop",
+                    "prompt": {
+                      "text": "ضع اسم الرقم تحت رقمه",
+                      "imageUrl": "images/ui/drag.webp",
+                      "audioUrl": "https://example.com/audio/ar/questions/numbers/q-drag.mp3"
+                    },
+                    "draggable": [
+                      { "id": "d_one", "text": "واحد", "audioUrl": "https://example.com/audio/ar/numbers/one-word.mp3" },
+                      { "id": "d_two", "text": "اثنان", "audioUrl": "https://example.com/audio/ar/numbers/two-word.mp3" },
+                      { "id": "d_three", "text": "ثلاثة", "audioUrl": "https://example.com/audio/ar/numbers/three-word.mp3" }
+                    ],
+                    "targets": [
+                      { "id": "t_one", "label": "١", "imageUrl": "images/numbers/one.webp" },
+                      { "id": "t_two", "label": "٢", "imageUrl": "images/numbers/two.webp" },
+                      { "id": "t_three", "label": "٣", "imageUrl": "images/numbers/three.webp" }
+                    ],
+                    "map": [
+                      { "dragId": "d_one", "targetId": "t_one" },
+                      { "dragId": "d_two", "targetId": "t_two" },
+                      { "dragId": "d_three", "targetId": "t_three" }
+                    ]
+                  },
+                  {
+                    "id": "nu_q_ordering",
+                    "type": "ordering",
+                    "prompt": {
+                      "text": "رتّب الأرقام من الأصغر إلى الأكبر",
+                      "imageUrl": "images/ui/order.webp",
+                      "audioUrl": "https://example.com/audio/ar/questions/numbers/q-order.mp3"
+                    },
+                    "tiles": [
+                      { "id": "o_1", "text": "١", "imageUrl": "images/numbers/one.webp", "audioUrl": "https://example.com/audio/ar/numbers/one-word.mp3" },
+                      { "id": "o_2", "text": "٢", "imageUrl": "images/numbers/two.webp", "audioUrl": "https://example.com/audio/ar/numbers/two-word.mp3" },
+                      { "id": "o_3", "text": "٣", "imageUrl": "images/numbers/three.webp", "audioUrl": "https://example.com/audio/ar/numbers/three-word.mp3" }
+                    ],
+                    "answer": { "orderedIds": ["o_1", "o_2", "o_3"] }
+                  },
+                  {
+                    "id": "nu_q_classification",
+                    "type": "classification",
+                    "prompt": {
+                      "text": "صنّف الأرقام: فردي / زوجي",
+                      "imageUrl": "images/ui/box.webp",
+                      "audioUrl": "https://example.com/audio/ar/questions/numbers/q-classify.mp3"
+                    },
+                    "categories": [
+                      { "id": "cat_odd", "label": "فردي" },
+                      { "id": "cat_even", "label": "زوجي" }
+                    ],
+                    "items": [
+                      { "id": "it_1", "text": "١", "imageUrl": "images/numbers/one.webp", "audioUrl": "https://example.com/audio/ar/numbers/one-word.mp3" },
+                      { "id": "it_2", "text": "٢", "imageUrl": "images/numbers/two.webp", "audioUrl": "https://example.com/audio/ar/numbers/two-word.mp3" },
+                      { "id": "it_3", "text": "٣", "imageUrl": "images/numbers/three.webp", "audioUrl": "https://example.com/audio/ar/numbers/three-word.mp3" }
+                    ],
+                    "answer": {
+                      "map": [
+                        { "itemId": "it_1", "categoryId": "cat_odd" },
+                        { "itemId": "it_2", "categoryId": "cat_even" },
+                        { "itemId": "it_3", "categoryId": "cat_odd" }
+                      ]
+                    }
+                  },
+                  {
+                    "id": "nu_q_coloring",
+                    "type": "coloring",
+                    "prompt": {
+                      "text": "لوّن داخل الرقم (٣) فقط",
+                      "imageUrl": "images/ui/color.webp",
+                      "audioUrl": "https://example.com/audio/ar/questions/numbers/q-color-3.mp3"
+                    },
+                    "canvas": {
+                      "baseImageUrl": "images/coloring/num3-outline.webp",
+                      "maskImageUrl": "images/coloring/num3-mask.webp",
+                      "targetHintImageUrl": "images/coloring/num3-hint.webp"
+                    },
+                    "successCriteria": { "coveragePercent": 0.6 }
+                  },
+                  {
+                    "id": "nu_q_build_construct",
+                    "type": "build_construct",
+                    "prompt": {
+                      "text": "كوّن كلمة: واحد",
+                      "imageUrl": "images/ui/letters.webp",
+                      "audioUrl": "https://example.com/audio/ar/questions/numbers/q-build-one.mp3"
+                    },
+                    "tiles": [
+                      { "id": "n1", "text": "و" },
+                      { "id": "n2", "text": "ا" },
+                      { "id": "n3", "text": "ح" },
+                      { "id": "n4", "text": "د" }
+                    ],
+                    "answer": { "text": "واحد" }
+                  }
+                ]
+              }
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
